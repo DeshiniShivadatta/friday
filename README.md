@@ -212,25 +212,4 @@ model Message {
 
 ---
 
-## Features Roadmap
 
-- [ ] Deploy to Vercel + Railway
-- [ ] Markdown rendering in answers
-- [ ] Image search results
-- [ ] Share conversation via public link
-- [ ] Rate limiting per user
-- [ ] Mobile responsive layout
-
----
-
-## Author
-
-**Shivadatta** — Full-Stack Developer  
-B.Tech CSE (AI & ML), KITSW — 2026  
-100xDevs Full-Stack Engineering Cohort
-
-[GitHub](https://github.com/DeshiniShivadatta) · [LinkedIn](https://linkedin.com/in/your-profile)
-
----
-
-> Built to learn. Designed to ship.
